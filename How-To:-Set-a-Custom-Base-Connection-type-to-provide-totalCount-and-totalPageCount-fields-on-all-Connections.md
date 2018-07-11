@@ -30,6 +30,7 @@ module Types
   end
 end
 ```
+(I'm sure the `total_page_count` method above could be cleaned up some)
 
 Then just create your specific connection classes based of the one above.
 ```ruby
@@ -44,4 +45,58 @@ module Directory
     end
   end
 end
+```
+
+Now in your connection queries you can do call those fields:
+```ruby
+{
+  widgets(first: 5) {
+    totalCount
+    totalPageCount
+    edges {
+      node {
+        id
+      }
+    }
+  }
+}
+```
+
+... and get a response like this:
+```
+{
+  "data": {
+    "widgets": {
+      "totalCount": 179,
+      "totalPageCount": 36,
+      "edges": [
+        {
+          "node": {
+            "id": "1"
+          }
+        },
+        {
+          "node": {
+            "id": "2"
+          }
+        },
+        {
+          "node": {
+            "id": "3"
+          }
+        },
+        {
+          "node": {
+            "id": "4"
+          }
+        },
+        {
+          "node": {
+            "id": "5"
+          }
+        }
+      ]
+    }
+  }
+}
 ```
