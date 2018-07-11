@@ -28,6 +28,20 @@ module Types
       (my_total_count / actual_page_size.to_f).ceil
     end
   end
-end```
+end
+```
 
 Then just create your specific connection classes based of the one above.
+```ruby
+frozen_string_literal: true
+
+module Directory
+  module Connections
+    # Define Graphql Connection for widgets
+    class WidgetsConnection < ::Types::BaseConnection
+      graphql_name 'WidgetsConnection'
+      edge_type(Directory::Edges::WidgetsEdge)
+    end
+  end
+end
+```
