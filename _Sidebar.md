@@ -1,0 +1,1 @@
+[Home](https://github.com/rmosolgo/graphql-ruby/wiki)
