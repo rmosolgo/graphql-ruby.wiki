@@ -16,3 +16,5 @@ Leave old mutations alone and create new mutations using the new syntax:
 
       field :old, field: OldMutation.field
     + field :new, mutation: NewMutation
+
+This will help you avoid `type must return GraphQL::BaseType, not NilClass (nil)` style errors. 
