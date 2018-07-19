@@ -1,6 +1,6 @@
 Welcome to the graphql-ruby wiki!
 
-### How To:
+### How Tos
 
 * [How To: Use prepare to modify or validate arguments or inputs](https://github.com/rmosolgo/graphql-ruby/wiki/How-To:-Use-prepare-to-modify-or-validate-arguments-or-inputs) 
 * [How To: Use New Class Based API Mutations with Old Define Style API](https://github.com/rmosolgo/graphql-ruby/wiki/How-To:-Use-New-Class-Based-API-Mutations-with-Old-Define-Style-API)
