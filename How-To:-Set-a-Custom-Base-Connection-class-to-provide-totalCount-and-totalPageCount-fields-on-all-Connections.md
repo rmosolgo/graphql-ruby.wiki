@@ -7,7 +7,7 @@ module Types
   class BaseConnection < GraphQL::Types::Relay::BaseConnection
     field :total_count, Integer, 'Total # of objects returned from this Plural Query', null: false
     def total_count
-      object.nodes&.count
+      object.items&.count
     end
 
     field :total_page_count, Integer, 'Total # of pages, based on total count and pagesize', null: false
